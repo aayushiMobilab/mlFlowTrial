@@ -134,3 +134,6 @@ mlruns/
 
 # Databricks
 .databricks/
+
+# Nimbalyst
+nimbalyst-local/
